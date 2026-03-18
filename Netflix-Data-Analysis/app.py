@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import os
 
 # Page Config
 st.set_page_config(page_title="Netflix Dashboard", layout="wide")
@@ -10,10 +11,14 @@ st.set_page_config(page_title="Netflix Dashboard", layout="wide")
 st.title("🎬 Netflix Data Analysis Dashboard")
 st.markdown("Explore Netflix content trends interactively")
 
-# Load Data
+
+#Load data
 @st.cache_data
 def load_data():
-    df = pd.read_csv("dataset/netflix_titles.csv")
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+    file_path = os.path.join(BASE_DIR, "dataset", "netflix_titles.csv")
+    
+    df = pd.read_csv(file_path)
     return df
 
 df = load_data()
