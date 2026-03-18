@@ -107,6 +107,10 @@ An interactive dashboard was created using Tableau to visualize:
 * Distribution by type, country, and genre
 * Ratings and duration analysis
 
+## Streamlit Web App
+A web app was created using streamlit.
+
+![Netflix Data Analysis App](visuals/charts/Netflix_Analysis_Web_App.png)
 ---
 
 ## 📁 Project Structure
@@ -114,6 +118,7 @@ An interactive dashboard was created using Tableau to visualize:
 ```
 Netflix-Data-Analysis
 │
+├── app.py
 ├── dataset
 ├── notebooks
 ├── visuals
@@ -149,12 +154,14 @@ jupyter notebook
 ```
 notebooks/netflix_analysis.ipynb
 ```
+## 🚀 Run Locally
 
+```bash
+streamlit run app.py
 ---
 
 ## 📌 Future Improvements
 
-* Add interactive dashboard using Streamlit
 * Perform sentiment analysis on content descriptions
 * Build recommendation system
 
